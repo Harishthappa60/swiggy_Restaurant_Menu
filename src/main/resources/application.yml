@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: swiggy_restaurant_menu
+  cloud:
+    config:
+      url: http://localhost:8882
